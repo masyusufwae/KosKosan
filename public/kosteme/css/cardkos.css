@@ -1,0 +1,49 @@
+
+.kost-card .card-title {
+  color: #1aa090;
+  font-weight: 700;
+}
+
+
+
+.kost-card .kost-price {
+  color:#1aa090;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.kost-card .facility-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.kost-card .facility-list li {
+  background: #1aa090;
+  border: 1px solid #e3e7ef;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-size: 0.92rem;
+  color: #ffffff;
+}
+
+#Kost-favorit .residence-arrow {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .kost-card .facility-list {
+    gap: 8px;
+  }
+
+  .kost-card .facility-list li {
+    font-size: 0.88rem;
+    padding: 6px 10px;
+  }
+}
+
+
+
